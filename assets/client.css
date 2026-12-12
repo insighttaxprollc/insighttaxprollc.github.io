@@ -1,0 +1,155 @@
+/* Bilingual home and business inquiry paths */
+.hero {padding:52px 0 48px}
+.hero .wrap {align-items:start}
+.hero-copy {padding:20px 0 0}
+.hero .hero-copy h1 {font-size:clamp(40px,4.45vw,61px);letter-spacing:-.063em;line-height:1.21;margin:16px 0 18px}
+:lang(en) .hero .hero-copy h1 {font-family:Georgia,'Times New Roman',serif;font-size:clamp(54px,5.95vw,81px);letter-spacing:-.058em;line-height:1.04}
+.hero .intro {font-size:16px;line-height:1.75;max-width:490px;text-wrap:pretty}
+.hero .intro:lang(en){max-width:530px}
+.hero-cta{margin-top:21px}
+.hero-note {margin-top:12px;font-size:12px;line-height:1.65;max-width:505px}
+.principal-link {display:inline-flex;align-items:baseline;gap:10px;font-size:12px;color:var(--green);line-height:1.55;margin-top:14px}
+.principal-link b {font-size:16px;color:var(--deep);letter-spacing:-.025em}
+.principal-link span:last-child {font-size:15px}
+.principal-link:hover b,.plan-link:hover,.map-link a:hover,.footer a:hover {text-decoration:underline;text-underline-offset:.23em}
+.choice strong {font-size:14px}
+.choice small {font-size:12px}
+.finder .hint {font-size:13px}
+.hero .choice {min-height:60px}
+.hero .finder-detail-note,.hero .finder-detail li {font-size:12px}
+.trust-item small {font-size:12px}
+#plans {padding:66px 0 0}
+#plans .section-head {margin-bottom:26px}
+.plan-lines {border-top:2px solid var(--green);background:#fff}
+.plan-row {display:grid;grid-template-columns:1.1fr 1.16fr .6fr;gap:32px;align-items:center;border-bottom:1px solid #cddad4;padding:24px 26px}
+.plan-monthly {background:#e5efe8}
+.plan-title {display:flex;gap:16px;align-items:baseline}
+.plan-index {color:#82602f;font:italic 21px Georgia,serif}
+.plan-row h3,.switch-line h3 {font-size:20px;line-height:1.36;letter-spacing:-.045em;text-wrap:balance}
+.plan-row p,.switch-line p,.plan-fees,.practice-info p {font-size:14px;line-height:1.7;color:#42585f}
+.plan-title p {font-size:13px;margin-top:6px}
+.plan-link {display:inline-flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;line-height:1.5;font-weight:750;color:var(--green);justify-self:end;min-height:42px}
+.plan-link span {font-size:18px;line-height:1}
+.plan-fees {font-size:13px;margin-top:17px;max-width:950px}
+.plan-fees b {color:var(--deep);margin-right:8px}
+.switch-line {display:flex;justify-content:space-between;align-items:center;gap:28px 50px;padding:30px 36px;margin-top:36px;border-radius:9px;background:var(--deep);color:#fff}
+.switch-line h3 {font-size:24px}
+.switch-line p {margin-top:7px;max-width:655px;color:#d3e5db}
+.switch-actions {display:flex;flex-direction:column;flex-shrink:0;align-items:start}
+.switch-actions a {color:white}
+.switch-actions .text-link {color:#bde2d0;border-bottom:1px solid #739a8d;padding:6px 0}
+.switch-actions .plan-link {padding-top:8px}
+.report-paper .titleline {gap:14px}
+.report .text-link {display:inline-flex;margin-top:16px;color:var(--green);font-size:14px}
+.report-row>span {font-family:Georgia,serif;color:#836033;font-size:14px}
+.report .report-row b {font-size:13px}
+.report .report-row small,.report>div:first-child>small,.report .report-paper .sample {display:block;font-size:12px;line-height:1.65;color:#495c63}
+.report>div:first-child>small {margin-top:5px}
+.byline-grid {display:grid;grid-template-columns:1.55fr 1fr;gap:68px;align-items:center}
+.byline-grid h2 {margin:10px 0 5px;font-size:clamp(28px,3.4vw,40px);font-family:Georgia,serif;letter-spacing:-.045em;line-height:1.28}
+.byline-grid .credential {font-size:14px;color:var(--green);font-weight:700;margin-top:5px}
+.byline-grid p {font-size:15px;color:#40545b;margin-top:11px}
+.byline-grid small {display:block;color:#52676c;margin-top:9px;font-size:12px}
+.practice-info {padding:25px 28px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:5px}
+.practice-info h3 {font-size:18px;letter-spacing:-.04em}
+.practice-info p {font-size:14px;margin-top:6px}
+.state-links {display:flex;gap:19px;margin-top:12px}
+.state-links a,.map-link a {font-size:14px;font-weight:700;color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.associate {border-top:1px solid var(--line);margin-top:22px;padding-top:17px;font-size:15px}
+.associate small {margin-top:3px}
+.map-link {margin-top:15px}
+.map-link a {color:#d0eadf}
+#contact .btn {min-height:44px;padding:10px 14px;font-size:13px}
+#contact .local-service-note {font-size:13px;margin-top:20px;line-height:1.75}
+#contact .secondary-links {margin-top:20px}
+#contact .secondary-links a {margin:0}
+#privacy {padding:26px 0;background:#14363d;color:#e9f4ee;border-top:1px solid #39545a}
+#privacy .wrap {display:grid;grid-template-columns:1fr 3.1fr;gap:24px;align-items:baseline}
+#privacy h2 {font-size:15px}
+#privacy p {color:#cfdfdd;font-size:13px;line-height:1.75}
+.footer .legal p {font-size:12px}
+.footer .footer-links {font-size:13px}
+@media (max-width:1100px) {
+ .navlinks {gap:15px;font-size:12px}
+ .nav {gap:12px}
+ .plan-row {gap:20px;padding:21px}
+ .plan-title {gap:10px}
+ .byline-grid {gap:36px}
+ .hero .wrap {gap:36px}
+}
+@media (min-width:761px) and (max-width:950px) {
+ .navlinks {display:none;position:absolute;top:74px;left:0;right:0;background:#fff;padding:18px 24px;box-shadow:0 10px 20px #102f3716;flex-direction:column;align-items:stretch;gap:0}
+ .navlinks.open {display:flex}
+ .navlinks a {padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+ .nav .menu {display:inline-flex;align-items:center;font-size:13px}
+ .hero .wrap {grid-template-columns:1fr 1fr;gap:24px}
+ .hero .hero-copy h1{font-size:36px}
+ :lang(en) .hero .hero-copy h1{font-size:48px}
+ .hero .finder {padding:21px 16px}
+ .hero-cta .btn {padding:10px;font-size:13px}
+ .choice {padding:8px;gap:9px}
+ .trust-item {padding:9px}
+ .trust-item>.icon {width:19px}
+ .plan-row {grid-template-columns:1fr 1fr;gap:10px 24px}
+ .plan-row .plan-link {grid-column:2;justify-self:start}
+ .switch-line {padding:23px;gap:30px}
+}
+@media (max-width:760px) {
+ .hero {padding:30px 0}
+ .hero .wrap {gap:24px}
+ .hero-copy {padding:0}
+ .hero .hero-copy h1 {font-size:clamp(33px,8.8vw,47px);margin:12px 0 15px}
+ :lang(en) .hero .hero-copy h1 {font-size:clamp(44px,12vw,60px)}
+ .hero .intro {font-size:14px;line-height:1.7}
+ .hero-note {font-size:12px;margin-top:10px}
+ .hero-cta {margin-top:15px;gap:8px}
+ .hero-cta .btn {min-width:120px;line-height:1.4;padding:10px 6px;font-size:13px;text-align:center}
+ .hero-cta .btn:lang(en) {font-size:12px}
+ .principal-link {margin-top:13px;gap:8px;flex-wrap:wrap}
+ .principal-link b {font-size:15px}
+ .choice small {font-size:11.5px}
+ .trust-item small {font-size:11px}
+ #plans {padding-top:42px}
+ .plan-row {grid-template-columns:1fr;gap:8px;padding:20px 17px 13px}
+ .plan-row h3 {font-size:19px}
+ .plan-title {display:block}
+ .plan-index {display:none}
+ .plan-title p {font-weight:650;font-size:14px;color:var(--deep);margin-top:7px}
+ .plan-description {font-size:14px}
+ .plan-link {justify-self:start}
+ .switch-line {padding:22px 20px;flex-direction:column;gap:12px;align-items:flex-start;margin-top:24px}
+ .switch-line h3 {font-size:21px}
+ .switch-actions {align-items:start;flex-shrink:1}
+ .byline-grid,#privacy .wrap {grid-template-columns:1fr;gap:22px}
+ .byline-grid p {font-size:14px}
+ .practice-info {padding:20px}
+ .report {padding:16px;gap:17px}
+ .report-paper {padding:13px}
+ .report-paper .titleline,.report .report-paper .sample {font-size:10px}
+ .report .report-row small,.report p {font-size:13px}
+ #privacy .wrap {gap:8px}
+ #contact .btn {flex:1;min-width:127px}
+ #contact .contact-info {grid-template-columns:1fr}
+ #contact .contact-info a {font-size:14px}
+ #contact .contact-info .secure {font-size:13px}
+ .footer .footer-links {gap:10px 18px}
+}
+@media (max-width:390px) {
+ .nav .brand {gap:7px}
+ .nav .brand-caption {font-size:8px;letter-spacing:.065em}
+ .nav .brand-name {font-size:14px}
+ .nav .nav-actions {gap:6px}
+ .nav .lang,.nav .menu {min-height:36px;font-size:12px;padding:7px 8px}
+ .nav .mark {width:33px;height:33px}
+}
+@media (max-width:345px) {
+ .nav .brand-caption {display:none}
+ .nav .brand-name {font-size:13px}
+ .nav .mark {width:28px;height:30px;font-size:16px}
+ .nav.wrap {padding-inline:12px}
+ .nav .lang,.nav .menu {padding:7px 6px}
+ .hero .hero-copy h1 {font-size:30px}
+ .hero-cta .btn{font-size:12px}
+ .hero .finder {padding:16px 12px}
+ .hero .choice {padding:9px 7px}
+}
