@@ -120,4 +120,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://insighttaxpro.com/en/services/trust-tax/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://insighttaxpro.com/services/trust-tax/" />
   </url>
+  <url>
+    <loc>https://insighttaxpro.com/services/change-accountant/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://insighttaxpro.com/services/change-accountant/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://insighttaxpro.com/en/services/change-accountant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://insighttaxpro.com/services/change-accountant/" />
+  </url>
+  <url>
+    <loc>https://insighttaxpro.com/en/services/change-accountant/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://insighttaxpro.com/services/change-accountant/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://insighttaxpro.com/en/services/change-accountant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://insighttaxpro.com/services/change-accountant/" />
+  </url>
 </urlset>
+
